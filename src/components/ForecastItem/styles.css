@@ -1,0 +1,17 @@
+.forecast-item {
+  background: #4463d5;
+  padding: 16px;
+  border-radius: 24px;
+  text-align: center;
+  width: 128px;
+}
+.forecast-item img{
+    width: 60%;
+}
+.forecast-day {
+    display: flex;
+    flex-direction: column;
+}
+.forecast-temp {
+    font-weight: 700;
+}
